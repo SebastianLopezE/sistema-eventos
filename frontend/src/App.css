@@ -1,0 +1,138 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family:
+    system-ui,
+    -apple-system,
+    sans-serif;
+  background-color: #f4f6f9;
+  color: #333;
+}
+
+.disposicion {
+  min-height: 100vh;
+}
+
+.barra-navegacion {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #5a677c;
+  padding: 1rem 2rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+}
+
+.contenido-principal {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.seccion-principal {
+  margin-bottom: 2rem;
+}
+
+.seccion-principal h1 {
+  font-size: 2rem;
+  color: #1a202c;
+}
+
+.seccion-principal p {
+  color: #718096;
+}
+
+/* Grilla responsive */
+.cuadricula-eventos {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+/* Tarjeta de Evento */
+.tarjeta-evento {
+  background: white;
+  border-radius: 10px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+}
+
+.insignia-tarjeta {
+  align-self: flex-start;
+  background: #e2e8f0;
+  color: #4a5568;
+  font-size: 0.75rem;
+  font-weight: bold;
+  padding: 4px 8px;
+  border-radius: 4px;
+  margin-bottom: 0.75rem;
+}
+
+.tarjeta-evento h3 {
+  margin-bottom: 0.5rem;
+  color: #2d3748;
+}
+
+.descripcion {
+  font-size: 0.9rem;
+  color: #4a5568;
+  margin-bottom: 1rem;
+}
+
+.informacion-tarjeta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  font-size: 0.85rem;
+  color: #718096;
+  margin-bottom: 1.5rem;
+}
+
+.pie-tarjeta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid #edf2f7;
+  padding-top: 1rem;
+}
+
+.precio {
+  font-weight: bold;
+  font-size: 1.1rem;
+  color: #2b6cb0;
+}
+
+/* Botones */
+.boton-primario {
+  background-color: #3182ce;
+  color: white;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.boton-secundario {
+  background-color: transparent;
+  color: #3182ce;
+  border: 1px solid #3182ce;
+  padding: 0.4rem 0.8rem;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.boton-primario:hover {
+  background-color: #2b6cb0;
+}
+
+.boton-secundario:hover {
+  background-color: #ebf8ff;
+}
